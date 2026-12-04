@@ -1,12 +1,156 @@
+/* Reset e Estilos Gerais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f0eb;
+    color: #4b3830;
+    padding: 20px;
+}
+
+/* Header da Estante */
+header {
+    background-color: #795548;
+    color: white;
+    padding: 20px 30px;
+    border-radius: 15px;
+    margin-bottom: 30px;
+}
+
+.header-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+header h1 {
+    font-size: 28px;
+}
+
+#user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+#user-name {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.btn-logout {
+    background-color: #5d4037;
+    font-size: 12px;
+    padding: 6px 12px;
+    border: 1px solid rgba(255,255,255,0.2);
+}
+
+/* Main Content */
+main {
+    max-width: 900px;
+    margin: auto;
+}
+
+.adicionar, .estante {
+    background-color: white;
+    padding: 25px;
+    border-radius: 15px;
+    margin-bottom: 25px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 22px;
+}
+
+input[type="text"], input[type="email"], input[type="password"] {
+    padding: 12px;
+    border: 1px solid #c9b5a8;
+    border-radius: 8px;
+    font-size: 15px;
+}
+
+#nomeLivro {
+    width: 70%;
+}
+
+button {
+    background-color: #795548;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #5d4037;
+}
+
+/* Cards de Livros */
+#listaLivros {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 20px;
+}
+
+.livro-card {
+    background-color: #fdfaf8;
+    border: 1px solid #e8ded6;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.livro-card h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.livro-card p {
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.livro-card input[type="range"] {
+    width: 100%;
+    margin-bottom: 15px;
+}
+
+.livro-card select {
+    width: 100%;
+    padding: 8px;
+    border-radius: 5px;
+    border: 1px solid #c9b5a8;
+    margin-bottom: 15px;
+}
+
+.btn-excluir {
+    background-color: #a63a3a;
+    width: 100%;
+    padding: 8px;
+    font-size: 13px;
+}
+
+.btn-excluir:hover {
+    background-color: #822b2b;
+}
+
+/* Estilos específicos da página de Auth */
 .pagina-auth {
-    padding: 0 20px 40px 20px;
+    padding: 40px 20px;
 }
 
 .auth-header {
-    background-color: #795548;
-    color: white;
-    padding: 18px 25px;
-    border-radius: 0;
     margin-bottom: 45px;
 }
 
@@ -16,8 +160,6 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    flex-wrap: wrap;
-    gap: 15px;
 }
 
 .marca-auth {
@@ -29,113 +171,44 @@
 
 .auth-nav {
     display: flex;
-    align-items: center;
-    gap: 10px;
-    flex-wrap: wrap;
+    gap: 15px;
 }
 
 .auth-nav a {
-    color: #f5f0eb;
+    color: white;
     text-decoration: none;
     font-size: 14px;
-    font-weight: bold;
-    padding: 6px 10px;
 }
 
-.btn-nav-auth {
-    background-color: #5d4037;
-    color: white;
-    margin: 0;
-    padding: 8px 14px;
-    font-size: 13px;
-    font-weight: bold;
-}
-
-.btn-nav-auth.destaque {
+.auth-box {
     background-color: white;
-    color: #4b3830;
-}
-
-.auth-main {
-    max-width: 980px;
-    margin: 0 auto;
-}
-
-.auth-hero {
-    text-align: center;
-    max-width: 620px;
-    margin: 0 auto 30px auto;
-}
-
-.auth-hero h1 {
-    font-size: 30px;
-    line-height: 1.25;
-    color: #4b3830;
-    margin-bottom: 10px;
-}
-
-.auth-hero p {
-    font-size: 15px;
-    color: #795548;
-}
-
-.auth-box,
-.letterboxd-card {
-    background-color: white;
-    padding: 28px;
+    padding: 30px;
     border-radius: 15px;
-    max-width: 440px;
-    margin: 0 auto 25px auto;
-    border: 1px solid #e6ddd5;
-    box-shadow: 0 10px 25px rgba(75, 56, 48, 0.08);
-}
-
-.auth-box .abas {
-    display: flex;
-    gap: 10px;
-    margin-bottom: 20px;
-}
-
-.auth-box .abas button {
-    flex: 1;
-    margin: 0;
-    background-color: #e8ded6;
-    color: #4b3830;
-}
-
-.auth-box .abas button.active {
-    background-color: #795548;
-    color: white;
+    max-width: 400px;
+    margin: 0 auto;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
 }
 
 .auth-form {
     display: none;
     flex-direction: column;
-    gap: 12px;
+    gap: 15px;
 }
 
 .auth-form.active {
     display: flex;
 }
 
-.auth-form label {
-    font-size: 13px;
-    font-weight: bold;
-    color: #4b3830;
+.abas {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
 }
 
-.auth-form input {
-    width: 100%;
+.abas button {
+    flex: 1;
 }
 
-.auth-form button {
-    width: 100%;
-    margin: 5px 0 0 0;
-}
-
-#auth-feedback {
-    margin-top: 15px;
-    font-weight: bold;
-    color: #5d4037;
-    text-align: center;
+.abas button.active {
+    background-color: #5d4037;
 }
